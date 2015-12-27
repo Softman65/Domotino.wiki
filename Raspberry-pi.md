@@ -1,7 +1,7 @@
 se ha escogido este dispositivo para presentar los datos en una pantalla
 #Hardware
-* rasperry pi+
-* 5 inch HDMI LCD v2
+* rasperry pi+ (http://www.raspberryshop.es/)
+* 5 inch HDMI LCD v2 (http://www.waveshare.com/wiki/5inch_HDMI_LCD)
 * Tarjeta micro SD 8GB
 * Conexión de red
 
